@@ -7,10 +7,17 @@ export const articles = [
 		url: 'https://zenn.dev/okayan22/articles/febcfa850007c6',
 	},
 	{
-		title: 'GitとGitHubを理解して活用する',
+		title: '【 Git Literacy Part 1 】リポジトリ作成とGitの基本コマンド',
 		description:
 			'GitHubのリポジトリ作成からSSH接続、ブランチの作成、コミット・プッシュまでの基本操作を解説。VS Codeを利用したGUIでのGit操作やGit Graphについても紹介しています。',
 		tags: ['Git', 'GitHub', 'VS Code', 'SSH'],
 		url: 'https://zenn.dev/okayan22/articles/01ab0442ea5770',
+	},
+	{
+		title: '【 Git Literacy Part 2 】Part1で行った操作をVSCode上で行う',
+		description:
+			'part1で行ったGitの基本操作をVS Code上で行う方法を解説。VS CodeのGit機能やGit Graph拡張機能を活用して、リポジトリ作成からコミット・プッシュまでの操作をGUIで行う手順を紹介しています。',
+		tags: ['Git', 'GitHub', 'VS Code', 'SSH'],
+		url: 'https://zenn.dev/okayan22/articles/1a728dacf350c6',
 	},
 ];
