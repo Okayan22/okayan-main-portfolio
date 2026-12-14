@@ -23,7 +23,7 @@ export const articles = [
 		{
 		title: 'LinuxServerをHeadlessで構築しSSH経由で遠隔操作してみる',
 		description:
-			'Raspberry Pi 5にUbuntu Serverをモニターなしで初期設定（ヘッドレス構築）する方法を解説。MacからSDカードのuser-dataとnetwork-configを直接編集し、ユーザー作成やSSH、固定IPアドレス、Avahi（mDNS）を設定して初回起動からSSH接続する手順をまとめています。',
+			'Raspberry Pi 5にUbuntu Serverをモニターなしで初期設定（ヘッドレス構築）する方法を解説。MacからSDカードのuser-dataとnetwork-configを直接編集し、ユーザー作成やSSH、固定IPアドレスを設定して初回起動からSSH接続する手順をまとめています。',
 		tags: ['Raspberry Pi', 'Ubuntu', 'SSH', 'Headless'],
 		url: 'https://zenn.dev/okayan22/articles/2255fd91c40854',
 	},
