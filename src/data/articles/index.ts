@@ -27,5 +27,13 @@ export const articles = [
 		tags: ['Raspberry Pi', 'Ubuntu', 'SSH', 'Headless'],
 		url: 'https://zenn.dev/okayan22/articles/2255fd91c40854',
 	},
+		{
+		title: 'Gitのコミット履歴に残った機密情報の対処法と .git の仕組み',
+		description:
+			'コミット履歴に混入したローカルのユーザー名やIPアドレスなどの機密情報への対処法と、.git ディレクトリの仕組みを解説。履歴リセットの手順やリモートURLを控える理由、マスキングや .gitignore などの再発防止策をまとめています。',
+		tags: ['Git', 'GitHub', 'Security', 'IP'],
+		url: 'https://zenn.dev/okayan22/articles/e6f422c0bcd7a8',
+	},
+
 
 ];
