@@ -16,7 +16,7 @@ export const products = [
 	{
 		name: 'RaspberryPi5-benchmark',
 		description:
-			'Raspberry Pi 5のベンチマークを行うルールです。ソースコードや結果・使い方はGitHubリポジトリをご覧ください。',
+			'Raspberry Pi 5のベンチマークを行うツールです。ソースコードや結果・使い方はGitHubリポジトリをご覧ください。',
 		tags: ['Raspberry Pi', 'Benchmark', 'GitHub'],
 		url: 'https://github.com/Okayan22/RaspberryPi5-benchmark',
 	},
